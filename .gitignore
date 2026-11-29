@@ -1,0 +1,19 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+.terraform.lock.hcl.backup
+
+# Sensitive files
+*.pem
+*.key
+.env
+*.tfvars
+*.auto.tfvars
+
+# OS files
+.DS_Store
+
